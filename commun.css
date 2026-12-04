@@ -164,6 +164,7 @@ header {
 }
 
 .logo_zone {
+    color: var(--texte_noir);
     text-decoration: none;
     display: flex;
     align-items: center;
@@ -172,15 +173,12 @@ header {
 
 .logo_zone:hover {
     transform: scale(1.04);
-    color: var(--texte_noir);
 }
 
 .logo {
     width: 84px;
     height: 58px;
     display: block;
-    color: inherit;
-    fill: currentColor;
 }
 
 nav ul {
@@ -576,10 +574,4 @@ body:not([class*="theme-"]) {
     pointer-events: none !important;
     filter: grayscale(0.85);
     user-select: none;
-}
-
-header nav ul li a,
-header .logo_zone,
-header .logo_zone .logo {
-    color: var(--texte_noir);
 }

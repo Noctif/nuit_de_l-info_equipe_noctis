@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="commun.css">
+    <link rel="stylesheet" href="accueil.css">
+    <title>Accueil — Musée 2006-2046</title>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo_zone">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 410" class="logo" aria-label="Logo KRONO — Musée 2006-2046" role="img">
+                <path fill="none" stroke="currentColor" stroke-width="15" d="M 72 242 A 228 222 0 0 1 528 242"/>
+                <path fill="none" stroke="currentColor" stroke-width="5" d="M 98 238 A 202 196 0 0 1 502 238 L 98 238 Z"/>
+                <polygon fill="currentColor" points="256,238 118,152 146,115 270,238"/>
+                <polygon fill="currentColor" points="284,238 200,66 400,66 316,238"/>
+                <polygon fill="currentColor" points="330,238 454,115 482,152 344,238"/>
+                <g fill="currentColor">
+                    <rect x="65" y="275" width="15" height="90"/>
+                    <polygon points="80,318 126,275 145,275 94,321 146,365 126,365 80,325"/>
+                    <rect x="160" y="318" width="15" height="47"/>
+                    <path d="M 160 275 L 212 275 A 26 26 0 0 1 212 327 L 175 327 L 175 313 L 210 313 A 12 12 0 0 0 210 289 L 160 289 Z"/>
+                    <polygon points="204,324 221,324 246,365 228,365"/>
+                    <path fill-rule="evenodd" d="M 304 273 A 47 47 0 1 1 304 367 A 47 47 0 1 1 304 273 Z M 304 287 A 33 33 0 1 0 304 353 A 33 33 0 1 0 304 287 Z"/>
+                    <polygon points="368,365 368,275 383,275 426,342 426,275 441,275 441,365 426,365 383,298 383,365"/>
+                    <path fill-rule="evenodd" d="M 505 273 A 47 47 0 1 1 505 367 A 47 47 0 1 1 505 273 Z M 505 287 A 33 33 0 1 0 505 353 A 33 33 0 1 0 505 287 Z"/>
+                </g>
+            </svg>
+        </a>
+        <nav id="nav_principale">
+            <ul>
+                <li class="page_nav_actuel"><a href="index.html">Accueil</a></li>
+                <li><a href="#" id="ouvrir_popup_visite">Visite</a></li>
+                <li><a href="boutique.html">Boutique</a></li>
+            </ul>
+        </nav>
+        <div class="header_droite" id="header_droite_actions">
+            <span class="hud_pas_header" id="hud_pas_global">0 pas</span>
+            <button type="button" class="bouton_choisir_theme" id="ouvrir_popup_themes">🎨 Thèmes</button>
+            <a href="compte.html" class="profil_nav" id="pseudo_header">Pseudo</a>
+        </div>
+    </header>
+
+    <!-- Bandeau Tutoriel Première Connexion avec la mascotte NOCTIS -->
+    <aside class="tuto_noctis_encart" id="tuto_noctis_encart">
+        <div class="noctis_identite_groupe"><img src="assets/noctis_avatar.png" alt="Noctis" class="noctis_avatar_rond"><div><span class="noctis_badge">NOCTIS</span><p id="tuto_noctis_texte" style="margin:0.4rem 0 0;">Bienvenue chez KRONO — Musée des réussites de l'Humanité (2006–2046) ! Tu démarres à 0 : ouvre ton tout premier booster ci-dessous pour débloquer le site, tes premières cartes et les autres pages.</p></div></div>
+        <button type="button" class="bouton_action" id="bouton_passer_tuto">Passer le tuto</button>
+    </aside>
+
+    <article class="booster_box">
+        <section class="booster_banner" id="zone_tuto_banniere">
+            <p>Booster dans&nbsp;:</p>
+            <p id="timer_booster_temps">00:00:00</p>
+        </section>
+
+        <section class="booster_zone_centrale">
+            <section class="booster_main">
+                <h1>Booster <span id="compteur_booster_restant">2/2</span></h1>
+                <p id="texte_instruction_booster">Ouvre un paquet booster (60% Carte TCG • 30% Thème • 10% Clé Boutique)</p>
+                <button type="button" class="booster_paquet" id="bouton_ouvrir_booster" aria-label="Booster à cliquer">
+                    <span style="font-size:2.6rem;">📦</span>
+                    <span>BOOSTER<br>2006 — 2046</span>
+                </button>
+                <a href="carte.html" class="lien_textuel" id="lien_collection_accueil">Voir ma collection TCG (<span id="competeur_cartes_debloque">0/13</span>) <span>&rarr;</span></a>
+            </section>
+
+            <section class="booster_defis" id="zone_tuto_defis">
+                <h3>Défis</h3>
+                <ul>
+                    <li id="booster_defi_1">Ouvrir ton premier booster du musée</li>
+                    <li id="booster_defi_2">Consulter une carte de l'époque 2026–2046</li>
+                    <li id="booster_defi_3">Lancer la caisse quotidienne en boutique</li>
+                </ul>
+                <hr class="separateur">
+                <p id="progression_des_defis_booster">0 / 3 défis terminés</p>
+                <p class="texte_gras">+<span id="booster_recompense_nombre">1</span> Booster</p>
+            </section>
+        </section>
+    </article>
+
+    <article class="visite_box texte_blanc" id="zone_tuto_visite">
+        <section class="visite_guidee">
+            <h3>Visite guidée</h3>
+            <p>La visite est organisée par notre mascotte <span class="texte_upper texte_gras">noctis</span> (débloque les fun facts)</p>
+            <a href="carte.html?mode=guide" class="lien_textuel texte_dore">visite &rarr;</a>
+        </section>
+        <section class="visite_classique">
+            <h3>Visite classique</h3>
+            <p>Vous choisissez vous-même ce que vous souhaitez voir et gagnez des pas en lisant</p>
+            <a href="carte.html?mode=classique" class="lien_textuel texte_dore">visite &rarr;</a>
+        </section>
+    </article>
+
+    <article class="boutique texte_blanc" id="zone_tuto_boutique">
+        <h3>Boutique Decathlon</h3>
+        <p>Débloque les équipements avec tes clés de booster, achète leurs thèmes exclusifs avec tes pas et découvre chaque fiche produit dédiée.</p>
+        <a href="boutique.html" class="lien_textuel texte_blanc">boutique &rarr;</a>
+    </article>
+
+    <!-- Pop-up Vraie Ouverture de Booster style Paquet TCG -->
+    <section class="popup_fond" id="popup_ouverture_booster">
+        <article class="popup_contenu" style="text-align:center;">
+            <button type="button" class="bouton_fermer_popup" id="fermer_popup_booster">&times;</button>
+            <h2>OUVERTURE DU PAQUET BOOSTER</h2>
+            <p id="consigne_dechirure_booster">Clique sur le haut du paquet pour le déchirer et révéler ta récompense !</p>
+
+            <div class="scene_ouverture_paquet">
+                <div class="paquet_booster_anime" id="paquet_booster_anime">
+                    <div class="paquet_haut">✂️ CLIQUE POUR DÉCHIRER</div>
+                    <div class="paquet_corps">
+                        <span style="font-size:3rem;">🏛️</span>
+                        <strong>MUSÉE 2006–2046</strong>
+                        <small>Édition Collector</small>
+                    </div>
+                </div>
+
+                <div class="carte_tcg_tirage" id="carte_tcg_tirage">
+                    <span id="tirage_badge_type" class="noctis_badge">CARTE TCG</span>
+                    <div id="tirage_icone" style="font-size:4.2rem;">🎮</div>
+                    <h3 id="tirage_titre" style="margin:0.4rem 0;">Titre</h3>
+                    <p id="tirage_sous_titre" style="margin:0; font-size:0.95rem;"></p>
+                </div>
+            </div>
+        </article>
+    </section>
+
+    <!-- Pop-up Sélecteur de Thèmes -->
+    <section class="popup_fond" id="popup_themes">
+        <article class="popup_contenu">
+            <button type="button" class="bouton_fermer_popup" id="fermer_popup_themes">&times;</button>
+            <h2>🎨 Choisir le thème du site</h2>
+            <p>Les thèmes débloqués dans les boosters ou achetés en boutique s'appliquent sur tout le musée.</p>
+            <div class="grille_themes_popup" id="grille_themes_popup"></div>
+        </article>
+    </section>
+
+    <!-- Pop-up Visite -->
+    <section class="popup_fond" id="popup_visite">
+        <article class="popup_contenu">
+            <button type="button" class="bouton_fermer_popup" id="fermer_popup_visite">&times;</button>
+            <h2>Choisissez votre mode de visite</h2>
+            <section class="visite_box texte_blanc">
+                <section class="visite_guidee">
+                    <h3>Visite guidée</h3>
+                    <p>La visite est organisée par notre mascotte <span class="texte_upper texte_gras">noctis</span></p>
+                    <a href="carte.html?mode=guide" class="lien_textuel texte_dore">visite &rarr;</a>
+                </section>
+                <section class="visite_classique">
+                    <h3>Visite classique</h3>
+                    <p>Vous choisissez vous-même ce que vous souhaitez voir et à votre rythme</p>
+                    <a href="carte.html?mode=classique" class="lien_textuel texte_dore">visite &rarr;</a>
+                </section>
+            </section>
+        </article>
+    </section>
+
+    
+    <!-- Mascotte NOCTIS interactive -->
+    <aside class="noctis_compagnon_widget" aria-label="Mascotte guide Noctis">
+        <div class="noctis_bulle_conseil" id="noctis_bulle_conseil">
+            <strong>🦊 NOCTIS — Ton Guide</strong>
+            <span id="noctis_texte_bulle">Clique sur moi si tu veux un conseil sur cette page !</span>
+        </div>
+        <button type="button" class="noctis_bouton_mascotte" id="noctis_bouton_mascotte" title="Discuter avec Noctis">
+            <img src="assets/noctis_complet.png" alt="Mascotte Noctis">
+        </button>
+    </aside>
+
+    <script src="script.js"></script>
+</body>
+</html>

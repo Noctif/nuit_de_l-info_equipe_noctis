@@ -147,26 +147,25 @@ const PRODUITS_DECATHLON = {
         verrouille_par_defaut: true,
         nature: "bivouac",
         classe_identite: "identite-produit-tente",
-        decor_titre: "⛺ BIVOUAC & CAMPING INSTANTANÉ QUECHUA",
-        decor_sous_titre: "Réf. Decathlon 8755225 — Montage 2 Seconds et repliage guidé.",
+        decor_titre: "🌌 BIVOUAC NOCTURNE & CLAIRIÈRE ÉTOILÉE",
+        decor_sous_titre: "Obscurité 99% Fresh & Black sous les étoiles en pleine montagne.",
         couleur_principale: "#047857",
         marque: "QUECHUA",
-        nom: "Tente de camping instantanée 2 places, 2 Seconds bleu",
-        reference_decathlon: "8755225",
-        prix_num: 59.99,
-        prix_decathlon: "59,99 €",
+        nom: "Tente de camping 2 Seconds - 2 personnes",
+        prix_num: 89.99,
+        prix_decathlon: "89,99 €",
         cout_pas_theme: 600,
         theme_id: "theme-quechua-bivouac",
         theme_nom: "Bivouac Étoilé Quechua",
         image: "https://contents.mediadecathlon.com/p2579531/k$026374a43902425023746c761d8e68cc/image_pixl.jpg?format=auto",
-        url_decathlon: "https://www.decathlon.fr/p/tente-de-camping-instantanee-2-places-2-seconds-bleu/340082/c98m8755225",
-        description: "Tente autoportante 2 personnes bleu canard avec montage instantané 2 Seconds et système de repliage guidé. Résiste aux vents jusqu'à 50 km/h (Force 6).",
-        tailles: ["2 Places (Bleu canard)"],
+        url_decathlon: "https://www.decathlon.fr/",
+        description: "Installation instantanée autoportante et tissu Fresh&Black bloquant 99% de la lumière pour dormir au frais en pleine nature.",
+        tailles: ["2 Places", "3 Places"],
         specs: [
-            { label: "Réf. Decathlon", valeur: "ID 8755225" },
-            { label: "Habitabilité", valeur: "Chambre 120 × 210 cm (H. 102 cm)" },
-            { label: "Transport", valeur: "Housse Ø 65 × 7 cm • Poids 2,9 kg" },
-            { label: "Imperméabilité", valeur: "Double-toit > 2000 mm / Sol > 2400 mm" }
+            { label: "Montage", valeur: "Instantané 2 Seconds" },
+            { label: "Technologie", valeur: "Fresh & Black 99% obscurité" },
+            { label: "Résistance vent", valeur: "50 km/h (Force 6)" },
+            { label: "Imperméabilité", valeur: "Colonne d'eau 2000 mm" }
         ]
     },
     urbain: {
@@ -174,27 +173,25 @@ const PRODUITS_DECATHLON = {
         verrouille_par_defaut: true,
         nature: "urbain",
         classe_identite: "identite-produit-urbain",
-        decor_titre: "🛴 MOBILITÉ ÉLECTRIQUE SEGWAY-NINEBOT",
-        decor_sous_titre: "Réf. Decathlon 8940393 — Moteur 500 W, suspension avant et pneus increvables.",
+        decor_titre: "🌃 MOBILITÉ URBAINE & NÉONS NOCTURNES",
+        decor_sous_titre: "Bitume citadin, double suspension et pliage express 1 seconde.",
         couleur_principale: "#6d28d9",
-        marque: "SEGWAY",
-        nom: "Trottinette électrique ninebot jusqu'à 25km, e2+ v2",
-        reference_decathlon: "8940393",
-        prix_num: 249.99,
-        prix_decathlon: "249,99 €",
-        ancien_prix: "299,99 €",
+        marque: "OXELO / ELOPS",
+        nom: "Trottinette adulte Town 9 EF V2",
+        prix_num: 179.99,
+        prix_decathlon: "179,99 €",
         cout_pas_theme: 750,
         theme_id: "theme-elops-urbain",
-        theme_nom: "Néon Nocturne Segway",
+        theme_nom: "Néon Nocturne Oxelo",
         image: "https://contents.mediadecathlon.com/p2755015/k$a1e247700050ca810bc37db9ebefa793/image_pixl.jpg?format=auto",
-        url_decathlon: "https://www.decathlon.fr/p/trottinette-electrique-ninebot-jusqu-a-25km-e2-v2/364972/m8940393",
-        description: "Trottinette électrique E2 Plus E II avec moteur 500 W (pentes jusqu'à 12 %), amortisseur avant à ressorts, pneus alvéolés 8,1 pouces increvables et clignotants intégrés.",
-        tailles: ["Taille unique"],
+        url_decathlon: "https://www.decathlon.fr/",
+        description: "Pliage mains libres Easyfold en 1 seconde, double suspension avant/arrière et frein au guidon pour les trajets quotidiens.",
+        tailles: ["Taille unique (145 - 195 cm)"],
         specs: [
-            { label: "Réf. Decathlon", valeur: "ID 8940393" },
-            { label: "Autonomie / Vitesse", valeur: "Jusqu'à 25 km (Éco) • Max 25 km/h" },
-            { label: "Motorisation", valeur: "500 W • Batterie 220 Wh (Smart BMS)" },
-            { label: "Sécurité & Étanchéité", valeur: "Frein élec. + tambour • IPX4 / IPX6" }
+            { label: "Pliage", valeur: "Easyfold 1 seconde" },
+            { label: "Roues", valeur: "200 mm gomme PU haute rebond" },
+            { label: "Suspensions", valeur: "Avant + Arrière" },
+            { label: "Poids", valeur: "7,4 kg" }
         ]
     },
     velo: {
@@ -293,12 +290,12 @@ async function charger_comptes_json_depuis_serveur() {
             comptes: [
                 {
                     cle: "admin",
-                    identifiant: "admin",
+                    identifiant: "kronos",
                     email: "admin@musee.fr",
-                    mdp: "admin",
+                    mdp: "noctis",
                     est_admin: true,
                     date_creation: "2026-12-04 02:45",
-                    donnees: creer_donnees_joueur_vierge("Admin", "admin@musee.fr", true)
+                    donnees: creer_donnees_joueur_vierge("kronos", "admin@musee.fr", true)
                 }
             ]
         };
@@ -334,16 +331,6 @@ async function persister_comptes_json(logAction) {
         localStorage.setItem("musee_2046_invite_v5", JSON.stringify(session.etat));
     }
     appliquer_theme_et_hud();
-}
-
-function exporter_fichier_comptes_json() {
-    const blob = new Blob([JSON.stringify(BASE_COMPTES_JSON, null, 2)], { type: "application/json" });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement("a");
-    a.href = url;
-    a.download = "comptes.json";
-    a.click();
-    URL.revokeObjectURL(url);
 }
 
 function obtenir_utilisateur_actif() {
@@ -433,11 +420,11 @@ document.addEventListener("DOMContentLoaded", async () => {
 
 function appliquer_verrouillage_navigation_tuto() {
     if (!etat) return;
-    const pageActuelle = window.location.pathname.split("/").pop() || "accueil.html";
+    const pageActuelle = window.location.pathname.split("/").pop() || "index.html";
     const verrouActif = !etat.est_admin && !etat.tuto_termine;
 
-    if (verrouActif && pageActuelle !== "accueil.html") {
-        window.location.replace("accueil.html");
+    if (verrouActif && pageActuelle !== "index.html") {
+        window.location.replace("index.html");
         return;
     }
 
@@ -459,15 +446,15 @@ function initialiser_mascotte_noctis() {
     if (!btnMascotte || !bulle || !texteBulle) return;
 
     const conseilsParPage = {
-        "accueil.html": "Ouvre tes boosters TCG pour gagner des pas, des cartes d'archives ou des Clés Boutique !",
+        "index.html": "Ouvre tes boosters TCG pour gagner des pas, des cartes d'archives ou des Clés Boutique !",
         "boutique.html": "Utilise tes Clés pour débloquer les produits verrouillés, et dépense tes pas pour acheter leurs thèmes exclusifs !",
         "carte.html": "Lis chaque carte jusqu'à la fin du chrono pour gagner +150 pas, ou lance ma visite guidée pour voir mes fun facts !",
         "produit.html": "Chaque équipement Decathlon possède son propre décor immersif et son thème achetable avec tes pas.",
-        "compte.html": "Tous les comptes créés ici sont sauvegardés dans data/comptes.json avec leur historique complet !"
+        "compte.html": "Gère ici tes informations personnelles, ton mot de passe et ta progression dans le musée !"
     };
 
-    const pageActuelle = window.location.pathname.split("/").pop() || "accueil.html";
-    texteBulle.textContent = conseilsParPage[pageActuelle] || conseilsParPage["accueil.html"];
+    const pageActuelle = window.location.pathname.split("/").pop() || "index.html";
+    texteBulle.textContent = conseilsParPage[pageActuelle] || conseilsParPage["index.html"];
 
     btnMascotte.addEventListener("click", () => {
         bulle.classList.toggle("bulle_ouverte");
@@ -1457,25 +1444,6 @@ function initialiser_page_compte() {
     document.getElementById("compte_stat_cartes").textContent = `${new Set(etat.cartes_inventaire).size} / ${CARTES_MUSEE.length}`;
     document.getElementById("compte_stat_pas").textContent = `${etat.pas_joueur.toLocaleString("fr-FR")} pas | ${etat.cles_boutique || 0} Clé(s) | ${etat.pass_vip || 0} Pass VIP`;
 
-    const listeComptesEl = document.getElementById("liste_comptes_json");
-    if (listeComptesEl) {
-        listeComptesEl.innerHTML = BASE_COMPTES_JSON.comptes.map((c) =>
-            `<li><strong>${c.identifiant}</strong> (${c.email}) — Créé le ${c.date_creation || "2026-12-04"} — ${c.donnees.pas_joueur} pas, ${c.donnees.cles_boutique || 0} Clé(s)</li>`
-        ).join("");
-    }
-
-    const listeHistEl = document.getElementById("liste_historique_compte");
-    if (listeHistEl && etat.historique) {
-        listeHistEl.innerHTML = etat.historique.slice(0, 15).map((h) =>
-            `<li><strong>[${h.date}]</strong> ${h.action}</li>`
-        ).join("");
-    }
-
-    const btnExport = document.getElementById("bouton_exporter_comptes_json");
-    if (btnExport) {
-        btnExport.addEventListener("click", exporter_fichier_comptes_json);
-    }
-
     const onglets = document.querySelectorAll(".onglet_compte");
     onglets.forEach((onglet) => {
         onglet.addEventListener("click", () => {
@@ -1509,7 +1477,7 @@ function initialiser_page_compte() {
         etat.tuto_termine = false;
         etat.etape_tuto = 0;
         await persister_comptes_json("Tutoriel Noctis relancé");
-        window.location.href = "accueil.html";
+        window.location.href = "index.html";
     });
 
     document.getElementById("bouton_deconnexion").addEventListener("click", () => {

@@ -9,7 +9,7 @@
 </head>
 <body>
     <header>
-        <a href="accueil.html" class="logo_zone">
+        <a href="index.html" class="logo_zone">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 410" class="logo" aria-label="Logo KRONO — Musée 2006-2046" role="img">
                 <path fill="none" stroke="currentColor" stroke-width="15" d="M 72 242 A 228 222 0 0 1 528 242"/>
                 <path fill="none" stroke="currentColor" stroke-width="5" d="M 98 238 A 202 196 0 0 1 502 238 L 98 238 Z"/>
@@ -30,7 +30,7 @@
         </a>
         <nav id="nav_principale">
             <ul>
-                <li><a href="accueil.html">Accueil</a></li>
+                <li><a href="index.html">Accueil</a></li>
                 <li><a href="#" id="ouvrir_popup_visite">Visite</a></li>
                 <li><a href="boutique.html">Boutique</a></li>
             </ul>
@@ -49,10 +49,9 @@
         <section class="auth_grille" id="zone_authentification">
             <form id="form_connexion" class="carte_auth">
                 <h2>Se connecter</h2>
-                <p class="aide_admin">Compte test Admin : <strong>admin</strong> / mot de passe : <strong>admin</strong></p>
-
+                
                 <label for="connexion_identifiant">Pseudo ou adresse mail</label>
-                <input type="text" id="connexion_identifiant" placeholder="Ex : admin ou Nuitudiant" required>
+                <input type="text" id="connexion_identifiant" placeholder="Ton pseudo ou adresse mail" required>
 
                 <label for="connexion_mdp">Mot de passe</label>
                 <input type="password" id="connexion_mdp" placeholder="••••••••" required>
@@ -116,10 +115,7 @@
                         <p>Solde de pas : <strong id="compte_stat_pas">0 pas</strong></p>
                     </section>
 
-                    <div style="display:flex; gap:0.8rem; flex-wrap:wrap;">
-        <button type="submit" class="bouton_enregistrer">Enregistrer les modifications</button>
-        <button type="button" class="bouton_enregistrer" id="bouton_exporter_comptes_json" style="background:var(--couleur_viste_guidee);">💾 Télécharger data/comptes.json</button>
-    </div>
+                    <button type="submit" class="bouton_enregistrer">Enregistrer les modifications</button>
                     <p class="message_confirmation" id="msg_infos_ok"></p>
                 </form>
 
@@ -144,13 +140,7 @@
                     <p>Attention : la suppression efface définitivement ton compte, tes cartes débloquées (2006–2045) et ton solde de pas.</p>
                     <button type="button" class="bouton_supprimer" id="bouton_supprimer_compte">Supprimer définitivement mon compte</button>
                 </section>
-            <hr class="separateur">
-    <h3>📂 Base de données des comptes (data/comptes.json)</h3>
-    <p style="font-size:0.95rem;">Tous les comptes créés et leur historique sont enregistrés dans <strong>data/comptes.json</strong> :</p>
-    <ul class="liste_comptes_json" id="liste_comptes_json"></ul>
-    <h4>Historique récent de ce compte :</h4>
-    <ul class="liste_comptes_json" id="liste_historique_compte"></ul>
-    </section>
+            </section>
         </section>
     </article>
 

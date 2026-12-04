@@ -35,7 +35,7 @@ class MuseeHandler(http.server.SimpleHTTPRequestHandler):
                 self.wfile.write(str(e).encode("utf-8"))
 
 if __name__ == "__main__":
-    print(f"Musée 2006-2046 lancé sur http://localhost:{PORT}/accueil.html")
+    print(f"Musée 2006-2046 lancé sur http://localhost:{PORT}/index.html")
     print("Tous les comptes créés et modifiés sont enregistrés dans : data/comptes.json")
     with socketserver.TCPServer(("", PORT), MuseeHandler) as httpd:
         httpd.serve_forever()
