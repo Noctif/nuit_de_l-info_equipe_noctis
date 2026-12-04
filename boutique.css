@@ -1,0 +1,199 @@
+body {
+    .boutique_entete {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-start;
+        flex-wrap: wrap;
+        gap: 1.5rem;
+        margin-bottom: 1.5rem;
+
+        h1 { margin: 0; font-size: 2rem; }
+        .compteur_pas_boutique { font-size: 1.4rem; font-weight: 800; color: var(--texte_noir); margin: 0.4rem 0 0; }
+        .badges_inventaire_boutique { display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 0.5rem; }
+        .badge_cles_boutique {
+            display: inline-block;
+            background: var(--couleur_banner_booster);
+            color: var(--texte_sur_dore);
+            padding: 0.35rem 0.9rem;
+            border-radius: 0.5rem;
+            font-weight: 800;
+        }
+        .boutique_actions_droite {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            gap: 0.8rem;
+            .bouton_roulette_entete {
+                background: var(--couleur_banner_booster);
+                color: var(--texte_sur_dore);
+                border: none;
+                border-radius: var(--arrondi_bloc);
+                padding: 0.9rem 1.4rem;
+                font-size: 1.05rem;
+                font-weight: 800;
+                cursor: pointer;
+                &:hover { filter: brightness(0.95); }
+            }
+        }
+    }
+
+    .info_promo_active {
+        background: var(--couleur_box_defis);
+        color: var(--texte_noir);
+        border: 2px solid var(--couleur_bordure);
+        padding: 0.9rem 1.4rem;
+        border-radius: var(--arrondi_bloc);
+        font-weight: 700;
+        margin-bottom: 2rem;
+    }
+
+    .grille_articles_boutique {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 1.8rem;
+
+        .article_carte {
+            background: var(--couleur_carte_fond);
+            color: var(--texte_noir);
+            border-radius: var(--arrondi_bloc);
+            padding: 1.2rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            position: relative;
+            border: 2px solid var(--couleur_bordure);
+
+            .article_visuel {
+                height: 165px;
+                background: #ffffff;
+                border-radius: 0.6rem;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                overflow: hidden;
+                margin-bottom: 1rem;
+                padding: 0.5rem;
+                img { max-width: 100%; max-height: 100%; object-fit: contain; }
+            }
+
+            .article_nom { font-weight: 800; font-size: 1.1rem; margin: 0 0 0.4rem; }
+            .article_palier { font-size: 0.92rem; margin: 0 0 0.5rem; }
+            .article_prix { font-size: 1.15rem; font-weight: 800; margin: 0 0 0.8rem; }
+            .actions_carte_boutique { display: flex; flex-direction: column; gap: 0.55rem; }
+
+            .bouton_voir_fiche {
+                background: var(--couleur_visite_classique);
+                color: #ffffff;
+                border: none;
+                border-radius: 0.5rem;
+                padding: 0.7rem;
+                font-weight: 800;
+                text-align: center;
+                text-decoration: none;
+                display: block;
+            }
+
+            .bouton_acheter_theme_direct {
+                background: var(--couleur_boutique);
+                color: #ffffff;
+                border: none;
+                border-radius: 0.5rem;
+                padding: 0.7rem;
+                font-weight: 800;
+                cursor: pointer;
+            }
+
+            .bouton_acheter_theme_direct:disabled { opacity: 0.5; cursor: not-allowed; }
+
+            &.article_verrouille {
+                .article_verrou_overlay {
+                    position: absolute;
+                    inset: 0;
+                    background: rgba(15, 18, 25, 0.94);
+                    color: #ffffff;
+                    border-radius: var(--arrondi_bloc);
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                    justify-content: center;
+                    text-align: center;
+                    padding: 1.2rem;
+                    font-weight: 800;
+                    font-size: 1.05rem;
+                    gap: 0.6rem;
+                    .cadenas_icone { font-size: 2.4rem; }
+                    .btn_debloquer_avec_cle {
+                        background: var(--couleur_banner_booster);
+                        color: var(--texte_sur_dore);
+                        border: none;
+                        border-radius: 0.5rem;
+                        padding: 0.65rem 1rem;
+                        font-weight: 900;
+                        cursor: pointer;
+                    }
+                }
+            }
+        }
+    }
+
+    .caisse_csgo_fenetre {
+        width: 100%;
+        height: 145px;
+        margin: 1.5rem 0;
+        overflow: hidden;
+        border: 3px solid var(--couleur_boutique);
+        border-radius: 0.8rem;
+        position: relative;
+        background: var(--couleur_page);
+    }
+
+    .caisse_csgo_curseur {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 50%;
+        width: 4px;
+        background: #e11d48;
+        z-index: 10;
+        transform: translateX(-50%);
+    }
+
+    .caisse_csgo_ruban { display: flex; height: 100%; align-items: center; will-change: transform; }
+
+    .caisse_item {
+        min-width: 160px;
+        height: 118px;
+        margin: 0 6px;
+        border-radius: 0.6rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 0.6rem;
+        font-weight: 800;
+        font-size: 0.92rem;
+        border: 2px solid #94a3b8;
+        text-align: center;
+        gap: 0.3rem;
+    }
+
+    .caisse_item.lot_PAS { background: #dcfce7; border-color: #16a34a; color: #052e16; }
+    .caisse_item.lot_PASS { background: #dbeafe; border-color: #2563eb; color: #172554; }
+    .caisse_item.lot_CLE { background: #fef3c7; border-color: #d97706; color: #451a03; }
+
+    .bouton_lancer_caisse {
+        background: var(--couleur_boutique);
+        color: #ffffff;
+        border: none;
+        border-radius: var(--arrondi_bloc);
+        padding: 0.9rem 2.2rem;
+        font-size: 1.15rem;
+        font-weight: 800;
+        cursor: pointer;
+        &:disabled { opacity: 0.5; cursor: not-allowed; }
+    }
+}
+
+@media (max-width: 960px) { body .grille_articles_boutique { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { body .grille_articles_boutique { grid-template-columns: 1fr; } }

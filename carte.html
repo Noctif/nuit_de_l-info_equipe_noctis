@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="commun.css">
+    <link rel="stylesheet" href="carte.css">
+    <title>Carte du Musée — Musée 2006-2046</title>
+</head>
+<body>
+    <header>
+        <a href="accueil.html" class="logo_zone">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 410" class="logo" aria-label="Logo KRONO — Musée 2006-2046" role="img">
+                <path fill="none" stroke="currentColor" stroke-width="15" d="M 72 242 A 228 222 0 0 1 528 242"/>
+                <path fill="none" stroke="currentColor" stroke-width="5" d="M 98 238 A 202 196 0 0 1 502 238 L 98 238 Z"/>
+                <polygon fill="currentColor" points="256,238 118,152 146,115 270,238"/>
+                <polygon fill="currentColor" points="284,238 200,66 400,66 316,238"/>
+                <polygon fill="currentColor" points="330,238 454,115 482,152 344,238"/>
+                <g fill="currentColor">
+                    <rect x="65" y="275" width="15" height="90"/>
+                    <polygon points="80,318 126,275 145,275 94,321 146,365 126,365 80,325"/>
+                    <rect x="160" y="318" width="15" height="47"/>
+                    <path d="M 160 275 L 212 275 A 26 26 0 0 1 212 327 L 175 327 L 175 313 L 210 313 A 12 12 0 0 0 210 289 L 160 289 Z"/>
+                    <polygon points="204,324 221,324 246,365 228,365"/>
+                    <path fill-rule="evenodd" d="M 304 273 A 47 47 0 1 1 304 367 A 47 47 0 1 1 304 273 Z M 304 287 A 33 33 0 1 0 304 353 A 33 33 0 1 0 304 287 Z"/>
+                    <polygon points="368,365 368,275 383,275 426,342 426,275 441,275 441,365 426,365 383,298 383,365"/>
+                    <path fill-rule="evenodd" d="M 505 273 A 47 47 0 1 1 505 367 A 47 47 0 1 1 505 273 Z M 505 287 A 33 33 0 1 0 505 353 A 33 33 0 1 0 505 287 Z"/>
+                </g>
+            </svg>
+        </a>
+        <nav id="nav_principale">
+            <ul>
+                <li><a href="accueil.html">Accueil</a></li>
+                <li class="page_nav_actuel"><a href="#" id="ouvrir_popup_visite">Visite</a></li>
+                <li><a href="boutique.html">Boutique</a></li>
+            </ul>
+        </nav>
+        <div class="header_droite" id="header_droite_actions">
+            <span class="hud_pas_header" id="hud_pas_global">0 pas</span>
+            <button type="button" class="bouton_choisir_theme" id="ouvrir_popup_themes">🎨 Thèmes</button>
+            <a href="compte.html" class="profil_nav" id="pseudo_header">Pseudo</a>
+        </div>
+    </header>
+
+    <article class="carte_conteneur">
+        <section class="carte_entete">
+            <h1 id="titre_page_visite">VISITE CLASSIQUE</h1>
+            <section class="actions_mode_entete">
+                <p class="badge_mode_visite" id="badge_mode_visite">Mode : Visite classique</p>
+                <button type="button" class="bouton_retour_galerie" id="bouton_retour_galerie">Toutes les cartes</button>
+            </section>
+        </section>
+
+        <!-- Vue 1 : Galerie de mini-aperçus TCG -->
+        <section class="galerie_mini_apercu" id="galerie_mini_apercu">
+            <p class="consigne_galerie">Clique sur une carte débloquée pour la lire et gagner des pas (<span id="compteur_collection_visite">0/13</span> débloquées) :</p>
+            <section class="grille_mini_cartes" id="grille_mini_cartes"></section>
+        </section>
+
+        <!-- Vue 2 : Détail complet de la carte -->
+        <section class="vue_detail_carte" id="vue_detail_carte">
+            <section class="carte_detail_box" id="carte_detail_box">
+                <section class="carte_visuel_colonne">
+                    <span class="carte_annee" id="carte_annee">2022</span>
+                    <section class="carte_illustration" id="carte_illustration">🤖</section>
+                    <span class="carte_progression_parcours" id="carte_progression_parcours">Carte 1 / 13</span>
+                </section>
+
+                <section class="carte_texte_colonne">
+                    <h2 id="carte_titre">Titre de l'invention</h2>
+                    <p class="carte_description" id="carte_description">Description de l'invention du musée.</p>
+
+                    <section id="zone_validation_pas" style="background:var(--couleur_page); padding:0.9rem 1.2rem; border-radius:0.6rem; border:1px solid var(--couleur_bordure);">
+                        <button type="button" class="bouton_action" id="bouton_valider_lecture_pas" disabled>Lis encore 8s pour valider (+150 pas)</button>
+                    </section>
+
+                    <!-- Fun fact & Guide : visibles UNIQUEMENT en mode Noctis (Visite Guidée) -->
+                    <section class="noctis_guide_carte" id="noctis_guide_carte" style="display:none;">
+                        <div style="display:flex; align-items:center; gap:0.9rem; margin-bottom:0.5rem;"><img src="assets/noctis_avatar.png" alt="Noctis" class="noctis_avatar_rond" style="width:52px; height:52px;"><p class="texte_gras" style="margin:0;">Guide <span class="texte_upper">noctis</span> — Étape <span id="etape_noctis_numero">1/4</span> :</p></div>
+                        <p id="carte_commentaire_noctis">Explication guidée de la mascotte.</p>
+                        <hr style="border-color:rgba(255,255,255,0.2);">
+                        <p class="texte_gras" style="color:var(--texte_dore);">💡 Fun fact exclusif Noctis :</p>
+                        <p id="carte_fun_fact">Anecdote historique.</p>
+                    </section>
+                </section>
+            </section>
+
+            <section class="carte_navigation_bas">
+                <button type="button" class="bouton_secondaire" id="bouton_carte_precedente">&larr; PRÉCÉDENT</button>
+                <button type="button" class="bouton_suivant" id="bouton_carte_suivante">SUIVANT &rarr;</button>
+            </section>
+        </section>
+    </article>
+
+    <!-- Pop-up Sélecteur de Thèmes -->
+    <section class="popup_fond" id="popup_themes">
+        <article class="popup_contenu">
+            <button type="button" class="bouton_fermer_popup" id="fermer_popup_themes">&times;</button>
+            <h2>🎨 Choisir le thème du site</h2>
+            <p>Les thèmes débloqués dans les boosters ou achetés en boutique s'appliquent sur tout le musée.</p>
+            <div class="grille_themes_popup" id="grille_themes_popup"></div>
+        </article>
+    </section>
+
+    <!-- Pop-up Visite -->
+    <section class="popup_fond" id="popup_visite">
+        <article class="popup_contenu">
+            <button type="button" class="bouton_fermer_popup" id="fermer_popup_visite">&times;</button>
+            <h2>Choisissez votre mode de visite</h2>
+            <section class="visite_box texte_blanc">
+                <section class="visite_guidee">
+                    <h3>Visite guidée</h3>
+                    <p>La visite est organisée par notre mascotte <span class="texte_upper texte_gras">noctis</span></p>
+                    <a href="carte.html?mode=guide" class="lien_textuel texte_dore">visite &rarr;</a>
+                </section>
+                <section class="visite_classique">
+                    <h3>Visite classique</h3>
+                    <p>Vous choisissez vous-même ce que vous souhaitez voir et à votre rythme</p>
+                    <a href="carte.html?mode=classique" class="lien_textuel texte_dore">visite &rarr;</a>
+                </section>
+            </section>
+        </article>
+    </section>
+
+    
+    <!-- Mascotte NOCTIS interactive -->
+    <aside class="noctis_compagnon_widget" aria-label="Mascotte guide Noctis">
+        <div class="noctis_bulle_conseil" id="noctis_bulle_conseil">
+            <strong>🦊 NOCTIS — Ton Guide</strong>
+            <span id="noctis_texte_bulle">Clique sur moi si tu veux un conseil sur cette page !</span>
+        </div>
+        <button type="button" class="noctis_bouton_mascotte" id="noctis_bouton_mascotte" title="Discuter avec Noctis">
+            <img src="assets/noctis_complet.png" alt="Mascotte Noctis">
+        </button>
+    </aside>
+
+    <script src="script.js"></script>
+</body>
+</html>

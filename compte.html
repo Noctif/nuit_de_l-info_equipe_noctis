@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="commun.css">
+    <link rel="stylesheet" href="compte.css">
+    <title>Compte — Musée 2006-2046</title>
+</head>
+<body>
+    <header>
+        <a href="accueil.html" class="logo_zone">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 410" class="logo" aria-label="Logo KRONO — Musée 2006-2046" role="img">
+                <path fill="none" stroke="currentColor" stroke-width="15" d="M 72 242 A 228 222 0 0 1 528 242"/>
+                <path fill="none" stroke="currentColor" stroke-width="5" d="M 98 238 A 202 196 0 0 1 502 238 L 98 238 Z"/>
+                <polygon fill="currentColor" points="256,238 118,152 146,115 270,238"/>
+                <polygon fill="currentColor" points="284,238 200,66 400,66 316,238"/>
+                <polygon fill="currentColor" points="330,238 454,115 482,152 344,238"/>
+                <g fill="currentColor">
+                    <rect x="65" y="275" width="15" height="90"/>
+                    <polygon points="80,318 126,275 145,275 94,321 146,365 126,365 80,325"/>
+                    <rect x="160" y="318" width="15" height="47"/>
+                    <path d="M 160 275 L 212 275 A 26 26 0 0 1 212 327 L 175 327 L 175 313 L 210 313 A 12 12 0 0 0 210 289 L 160 289 Z"/>
+                    <polygon points="204,324 221,324 246,365 228,365"/>
+                    <path fill-rule="evenodd" d="M 304 273 A 47 47 0 1 1 304 367 A 47 47 0 1 1 304 273 Z M 304 287 A 33 33 0 1 0 304 353 A 33 33 0 1 0 304 287 Z"/>
+                    <polygon points="368,365 368,275 383,275 426,342 426,275 441,275 441,365 426,365 383,298 383,365"/>
+                    <path fill-rule="evenodd" d="M 505 273 A 47 47 0 1 1 505 367 A 47 47 0 1 1 505 273 Z M 505 287 A 33 33 0 1 0 505 353 A 33 33 0 1 0 505 287 Z"/>
+                </g>
+            </svg>
+        </a>
+        <nav id="nav_principale">
+            <ul>
+                <li><a href="accueil.html">Accueil</a></li>
+                <li><a href="#" id="ouvrir_popup_visite">Visite</a></li>
+                <li><a href="boutique.html">Boutique</a></li>
+            </ul>
+        </nav>
+        <div class="header_droite" id="header_droite_actions">
+            <span class="hud_pas_header" id="hud_pas_global">0 pas</span>
+            <button type="button" class="bouton_choisir_theme" id="ouvrir_popup_themes">🎨 Thèmes</button>
+            <a href="compte.html" class="profil_nav page_nav_actuel" id="pseudo_header">Pseudo</a>
+        </div>
+    </header>
+
+    <article class="compte_box">
+        <h1>COMPTE</h1>
+
+        <!-- Écran Connexion / Inscription -->
+        <section class="auth_grille" id="zone_authentification">
+            <form id="form_connexion" class="carte_auth">
+                <h2>Se connecter</h2>
+                <p class="aide_admin">Compte test Admin : <strong>admin</strong> / mot de passe : <strong>admin</strong></p>
+
+                <label for="connexion_identifiant">Pseudo ou adresse mail</label>
+                <input type="text" id="connexion_identifiant" placeholder="Ex : admin ou Nuitudiant" required>
+
+                <label for="connexion_mdp">Mot de passe</label>
+                <input type="password" id="connexion_mdp" placeholder="••••••••" required>
+
+                <button type="submit" class="bouton_enregistrer">Connexion</button>
+                <p class="message_erreur" id="msg_erreur_connexion"></p>
+            </form>
+
+            <form id="form_inscription" class="carte_auth">
+                <h2>Créer un compte joueur</h2>
+
+                <label for="inscription_pseudo">Pseudo</label>
+                <input type="text" id="inscription_pseudo" placeholder="Ton pseudo" required>
+
+                <label for="inscription_email">Adresse mail</label>
+                <input type="email" id="inscription_email" placeholder="ton.mail@exemple.fr" required>
+
+                <label for="inscription_mdp">Mot de passe</label>
+                <input type="password" id="inscription_mdp" placeholder="Choisis un mot de passe" required>
+
+                <button type="submit" class="bouton_enregistrer">Créer mon compte</button>
+                <p class="message_erreur" id="msg_erreur_inscription"></p>
+            </form>
+        </section>
+
+        <!-- Écran Gestion du compte connecté -->
+        <section class="compte_grille" id="zone_gestion_compte">
+            <aside class="compte_menu">
+                <ul>
+                    <li><button type="button" class="onglet_compte onglet_actif" data-cible="section_infos_generales">Informations générales</button></li>
+                    <li><button type="button" class="onglet_compte" data-cible="section_mot_de_passe">Mot de passe</button></li>
+                    <li><button type="button" class="onglet_compte" data-cible="section_suppression_compte">Suppression du compte</button></li>
+                </ul>
+                <hr class="separateur">
+                <button type="button" class="bouton_menu_secondaire" id="bouton_rejouer_tuto">Revoir le tutoriel NOCTIS</button>
+                <button type="button" class="bouton_deconnexion" id="bouton_deconnexion">Se déconnecter</button>
+            </aside>
+
+            <section class="compte_panneau">
+                <section class="encart_admin_illimite" id="encart_admin_illimite">
+                    <h3>Mode Administrateur Illimité actif</h3>
+                    <p>Tu disposes des boosters infinis, des 13 cartes débloquées, de tous les thèmes et de 999 999 pas.</p>
+                    <section class="actions_admin_rapides">
+                        <button type="button" class="bouton_admin" id="admin_tout_debloquer">Tout débloquer (Cartes + Thèmes + Pas)</button>
+                        <button type="button" class="bouton_admin" id="admin_reinitialiser_collection">Tester progression depuis 0</button>
+                    </section>
+                </section>
+
+                <form id="section_infos_generales" class="formulaire_compte panneau_actif">
+                    <h3>Informations générales</h3>
+
+                    <label for="champ_pseudo">Pseudo</label>
+                    <input type="text" id="champ_pseudo" required>
+
+                    <label for="champ_email">Adresse mail</label>
+                    <input type="email" id="champ_email" required>
+
+                    <section class="resume_progression_compte">
+                        <p>Rôle du compte : <strong id="compte_stat_role">Utilisateur</strong></p>
+                        <p>Cartes du musée débloquées : <strong id="compte_stat_cartes">0 / 13</strong></p>
+                        <p>Solde de pas : <strong id="compte_stat_pas">0 pas</strong></p>
+                    </section>
+
+                    <div style="display:flex; gap:0.8rem; flex-wrap:wrap;">
+        <button type="submit" class="bouton_enregistrer">Enregistrer les modifications</button>
+        <button type="button" class="bouton_enregistrer" id="bouton_exporter_comptes_json" style="background:var(--couleur_viste_guidee);">💾 Télécharger data/comptes.json</button>
+    </div>
+                    <p class="message_confirmation" id="msg_infos_ok"></p>
+                </form>
+
+                <form id="section_mot_de_passe" class="formulaire_compte">
+                    <h3>Modifier le mot de passe</h3>
+
+                    <label for="mdp_actuel">Mot de passe actuel</label>
+                    <input type="password" id="mdp_actuel" required>
+
+                    <label for="mdp_nouveau">Nouveau mot de passe</label>
+                    <input type="password" id="mdp_nouveau" required>
+
+                    <label for="mdp_confirmation">Confirmer le nouveau mot de passe</label>
+                    <input type="password" id="mdp_confirmation" required>
+
+                    <button type="submit" class="bouton_enregistrer">Mettre à jour le mot de passe</button>
+                    <p class="message_confirmation" id="msg_mdp_ok"></p>
+                </form>
+
+                <section id="section_suppression_compte" class="formulaire_compte zone_danger">
+                    <h3>Suppression du compte</h3>
+                    <p>Attention : la suppression efface définitivement ton compte, tes cartes débloquées (2006–2045) et ton solde de pas.</p>
+                    <button type="button" class="bouton_supprimer" id="bouton_supprimer_compte">Supprimer définitivement mon compte</button>
+                </section>
+            <hr class="separateur">
+    <h3>📂 Base de données des comptes (data/comptes.json)</h3>
+    <p style="font-size:0.95rem;">Tous les comptes créés et leur historique sont enregistrés dans <strong>data/comptes.json</strong> :</p>
+    <ul class="liste_comptes_json" id="liste_comptes_json"></ul>
+    <h4>Historique récent de ce compte :</h4>
+    <ul class="liste_comptes_json" id="liste_historique_compte"></ul>
+    </section>
+        </section>
+    </article>
+
+    <!-- Pop-up Sélecteur de Thèmes -->
+    <section class="popup_fond" id="popup_themes">
+        <article class="popup_contenu">
+            <button type="button" class="bouton_fermer_popup" id="fermer_popup_themes">&times;</button>
+            <h2>🎨 Choisir le thème du site</h2>
+            <p>Les thèmes débloqués dans les boosters ou achetés en boutique s'appliquent sur tout le musée.</p>
+            <div class="grille_themes_popup" id="grille_themes_popup"></div>
+        </article>
+    </section>
+
+    <!-- Pop-up Visite -->
+    <section class="popup_fond" id="popup_visite">
+        <article class="popup_contenu">
+            <button type="button" class="bouton_fermer_popup" id="fermer_popup_visite">&times;</button>
+            <h2>Choisissez votre mode de visite</h2>
+            <section class="visite_box texte_blanc">
+                <section class="visite_guidee">
+                    <h3>Visite guidée</h3>
+                    <p>La visite est organisée par notre mascotte <span class="texte_upper texte_gras">noctis</span></p>
+                    <a href="carte.html?mode=guide" class="lien_textuel texte_dore">visite &rarr;</a>
+                </section>
+                <section class="visite_classique">
+                    <h3>Visite classique</h3>
+                    <p>Vous choisissez vous-même ce que vous souhaitez voir et à votre rythme</p>
+                    <a href="carte.html?mode=classique" class="lien_textuel texte_dore">visite &rarr;</a>
+                </section>
+            </section>
+        </article>
+    </section>
+
+    
+    <!-- Mascotte NOCTIS interactive -->
+    <aside class="noctis_compagnon_widget" aria-label="Mascotte guide Noctis">
+        <div class="noctis_bulle_conseil" id="noctis_bulle_conseil">
+            <strong>🦊 NOCTIS — Ton Guide</strong>
+            <span id="noctis_texte_bulle">Clique sur moi si tu veux un conseil sur cette page !</span>
+        </div>
+        <button type="button" class="noctis_bouton_mascotte" id="noctis_bouton_mascotte" title="Discuter avec Noctis">
+            <img src="assets/noctis_complet.png" alt="Mascotte Noctis">
+        </button>
+    </aside>
+
+    <script src="script.js"></script>
+</body>
+</html>

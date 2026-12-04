@@ -1,0 +1,273 @@
+body {
+    .carte_conteneur {
+        max-width: 1020px;
+        margin: 0 auto;
+
+        .carte_entete {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+
+            h1 {
+                margin: 0;
+                font-size: 2rem;
+            }
+
+            .actions_mode_entete {
+                display: flex;
+                align-items: center;
+                gap: 0.8rem;
+                flex-wrap: wrap;
+
+                .badge_mode_visite {
+                    background: var(--couleur_viste_guidee);
+                    color: var(--texte_blanc);
+                    padding: 0.5rem 1rem;
+                    border-radius: var(--arrondi_bloc);
+                    font-weight: 600;
+                    margin: 0;
+                }
+
+                .bouton_retour_galerie {
+                    background: var(--couleur_box_defis);
+                    color: var(--texte_noir);
+                    border: 2px solid var(--couleur_bordure);
+                    border-radius: var(--arrondi_bloc);
+                    padding: 0.5rem 1rem;
+                    font-weight: 700;
+                    cursor: pointer;
+                    display: none;
+
+                    &.visible {
+                        display: inline-block;
+                    }
+                }
+            }
+        }
+
+        .galerie_mini_apercu {
+            display: none;
+
+            &.galerie_active {
+                display: block;
+            }
+
+            .consigne_galerie {
+                font-size: 1.15rem;
+                font-weight: 600;
+                margin-bottom: 1.2rem;
+            }
+
+            .grille_mini_cartes {
+                display: grid;
+                grid-template-columns: repeat(4, 1fr);
+                gap: 1.2rem;
+
+                .mini_carte {
+                    background: var(--couleur_carte_fond);
+                    color: var(--texte_noir);
+                    border: 2px solid var(--couleur_bordure);
+                    border-radius: var(--arrondi_bloc);
+                    padding: 1rem;
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                    text-align: center;
+                    cursor: pointer;
+                    transition: transform 0.2s ease;
+
+                    &:hover:not(.mini_carte_verrouillee) {
+                        transform: translateY(-4px);
+                        background: var(--couleur_box_defis);
+                    }
+
+                    .mini_annee {
+                        background: var(--couleur_boutique);
+                        color: #ffffff;
+                        font-size: 0.85rem;
+                        font-weight: 700;
+                        padding: 0.2rem 0.7rem;
+                        border-radius: 1rem;
+                    }
+
+                    .mini_icone {
+                        font-size: 2.8rem;
+                        margin: 0.8rem 0;
+                    }
+
+                    .mini_titre {
+                        font-weight: 700;
+                        font-size: 0.95rem;
+                        margin: 0;
+                        line-height: 1.3;
+                    }
+
+                    &.mini_carte_verrouillee {
+                        opacity: 0.55;
+                        cursor: not-allowed;
+
+                        .mini_annee {
+                            background: #666;
+                            color: #fff;
+                        }
+                    }
+                }
+            }
+        }
+
+        .vue_detail_carte {
+            display: none;
+
+            &.detail_actif {
+                display: block;
+            }
+
+            .carte_detail_box {
+                background: var(--couleur_carte_fond);
+                color: var(--texte_noir);
+                border: 3px solid var(--couleur_bordure);
+                border-radius: var(--arrondi_bloc);
+                padding: 2.2rem;
+                display: flex;
+                flex-direction: row;
+                gap: 2.5rem;
+
+                .carte_visuel_colonne {
+                    flex: 1;
+                    background: var(--couleur_box_defis);
+                    border-radius: var(--arrondi_bloc);
+                    padding: 1.5rem;
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                    justify-content: space-between;
+                    text-align: center;
+
+                    .carte_annee {
+                        background: var(--couleur_boutique);
+                        color: #ffffff;
+                        font-weight: 700;
+                        font-size: 1.2rem;
+                        padding: 0.35rem 1.2rem;
+                        border-radius: 1rem;
+                    }
+
+                    .carte_illustration {
+                        font-size: 6rem;
+                        margin: 1.5rem 0;
+                    }
+
+                    .carte_progression_parcours {
+                        font-weight: 700;
+                    }
+                }
+
+                .carte_texte_colonne {
+                    flex: 2;
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: space-between;
+                    gap: 1rem;
+
+                    h2 {
+                        margin: 0;
+                        font-size: 1.7rem;
+                    }
+
+                    .carte_description {
+                        font-size: 1.1rem;
+                        line-height: 1.6;
+                        margin: 0;
+                    }
+
+                    .noctis_guide_carte {
+                        background: var(--couleur_viste_guidee);
+                        color: var(--texte_blanc);
+                        border-radius: var(--arrondi_bloc);
+                        padding: 1.1rem 1.4rem;
+
+                        p {
+                            margin: 0.3rem 0;
+                        }
+
+                        span {
+                            color: #ffffff;
+                        }
+                    }
+                }
+            }
+
+            .carte_navigation_bas {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                margin-top: 1.8rem;
+                gap: 1rem;
+
+                .bouton_secondaire,
+                .bouton_suivant {
+                    border: none;
+                    border-radius: var(--arrondi_bloc);
+                    padding: 0.9rem 1.8rem;
+                    font-size: 1.15rem;
+                    font-weight: 700;
+                    cursor: pointer;
+                }
+
+                .bouton_secondaire {
+                    background: var(--couleur_visite_classique);
+                    color: var(--texte_blanc);
+                }
+
+                .bouton_suivant {
+                    background: var(--couleur_boutique);
+                    color: #ffffff;
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        .carte_conteneur {
+            .carte_entete h1 {
+                font-size: 1.5rem;
+            }
+
+            .galerie_mini_apercu .grille_mini_cartes {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 0.8rem;
+            }
+
+            .vue_detail_carte {
+                .carte_detail_box {
+                    flex-direction: column;
+                    padding: 1.2rem;
+                    gap: 1.2rem;
+
+                    .carte_visuel_colonne .carte_illustration {
+                        font-size: 4.5rem;
+                        margin: 0.8rem 0;
+                    }
+
+                    .carte_texte_colonne h2 {
+                        font-size: 1.35rem;
+                    }
+                }
+
+                .carte_navigation_bas {
+                    .bouton_secondaire,
+                    .bouton_suivant {
+                        flex: 1;
+                        padding: 0.85rem 1rem;
+                        font-size: 1rem;
+                    }
+                }
+            }
+        }
+    }
+}

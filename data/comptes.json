@@ -1,0 +1,68 @@
+{
+  "comptes": [
+    {
+      "cle": "admin",
+      "identifiant": "admin",
+      "email": "admin@musee.fr",
+      "mdp": "admin",
+      "est_admin": true,
+      "date_creation": "2026-12-04 02:45",
+      "donnees": {
+        "pseudo": "Admin",
+        "email": "admin@musee.fr",
+        "est_admin": true,
+        "boosters_restants": 999,
+        "boosters_max": 2,
+        "prochain_booster_fin": null,
+        "fin_boutique_quotidienne": null,
+        "cartes_inventaire": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "pas_joueur": 999999,
+        "cles_boutique": 99,
+        "pass_vip": 10,
+        "produits_debloques": [
+          "chaussettes",
+          "velo",
+          "tente",
+          "urbain"
+        ],
+        "themes_debloques": [
+          "default",
+          "theme-noctis-nuit",
+          "theme-artengo-court",
+          "theme-van-rysel-gravel",
+          "theme-quechua-bivouac",
+          "theme-elops-urbain"
+        ],
+        "theme_actif": "default",
+        "caisse_boutique_ouverte_aujourd_hui": false,
+        "tuto_termine": true,
+        "etape_tuto": 4,
+        "defis": [
+          true,
+          true,
+          true
+        ],
+        "historique": [
+          {
+            "date": "2026-12-04 02:45",
+            "action": "Compte Administrateur initialisé dans data/comptes.json"
+          }
+        ]
+      }
+    }
+  ]
+}

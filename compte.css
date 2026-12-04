@@ -1,0 +1,288 @@
+body {
+    .compte_box {
+        max-width: 980px;
+        margin: 0 auto;
+
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .auth_grille {
+            display: none;
+            flex-direction: row;
+            gap: 2rem;
+
+            &.actif {
+                display: flex;
+            }
+
+            .carte_auth {
+                flex: 1;
+                background: var(--couleur_carte_fond);
+                color: var(--texte_noir);
+                border: 2px solid var(--couleur_bordure);
+                border-radius: var(--arrondi_bloc);
+                padding: 2rem;
+                display: flex;
+                flex-direction: column;
+                gap: 0.75rem;
+
+                h2 {
+                    margin-top: 0;
+                }
+
+                .aide_admin {
+                    background: var(--couleur_box_defis);
+                    padding: 0.6rem 0.9rem;
+                    border-radius: 0.5rem;
+                    font-size: 0.95rem;
+                    margin: 0;
+                }
+
+                label {
+                    font-weight: 600;
+                }
+
+                input {
+                    padding: 0.75rem 1rem;
+                    border: 2px solid var(--couleur_bordure);
+                    border-radius: 0.5rem;
+                    font-size: 1rem;
+                    background: var(--couleur_page);
+                    color: var(--texte_noir);
+                }
+
+                .bouton_enregistrer {
+                    margin-top: 0.8rem;
+                    background: var(--couleur_boutique);
+                    color: var(--texte_blanc);
+                    border: none;
+                    border-radius: 0.5rem;
+                    padding: 0.85rem 1.4rem;
+                    font-size: 1.05rem;
+                    font-weight: 700;
+                    cursor: pointer;
+                }
+
+                .message_erreur {
+                    color: #b93838;
+                    font-weight: 700;
+                    margin: 0;
+                }
+            }
+        }
+
+        .compte_grille {
+            display: none;
+            flex-direction: row;
+            gap: 2rem;
+
+            &.actif {
+                display: flex;
+            }
+
+            .compte_menu {
+                flex: 1;
+                background: var(--couleur_box_defis);
+                border: 1px solid var(--couleur_bordure);
+                border-radius: var(--arrondi_bloc);
+                padding: 1.5rem;
+                height: fit-content;
+                display: flex;
+                flex-direction: column;
+                gap: 0.7rem;
+
+                ul {
+                    list-style: none;
+                    padding: 0;
+                    margin: 0;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 0.6rem;
+
+                    .onglet_compte {
+                        width: 100%;
+                        text-align: left;
+                        background: transparent;
+                        color: var(--texte_noir);
+                        border: none;
+                        padding: 0.8rem 1rem;
+                        border-radius: 0.5rem;
+                        font-size: 1.05rem;
+                        font-weight: 600;
+                        cursor: pointer;
+
+                        &.onglet_actif {
+                            background: var(--couleur_boutique);
+                            color: var(--texte_dore);
+                        }
+                    }
+                }
+
+                .bouton_menu_secondaire,
+                .bouton_deconnexion {
+                    width: 100%;
+                    border: none;
+                    border-radius: 0.5rem;
+                    padding: 0.75rem;
+                    font-weight: 700;
+                    cursor: pointer;
+                }
+
+                .bouton_menu_secondaire {
+                    background: var(--couleur_viste_guidee);
+                    color: var(--texte_blanc);
+                }
+
+                .bouton_deconnexion {
+                    background: #b93838;
+                    color: var(--texte_blanc);
+                }
+            }
+
+            .compte_panneau {
+                flex: 2;
+                background: var(--couleur_carte_fond);
+                color: var(--texte_noir);
+                border-radius: var(--arrondi_bloc);
+                padding: 2rem;
+                border: 2px solid var(--couleur_bordure);
+
+                .encart_admin_illimite {
+                    display: none;
+                    background: var(--couleur_boutique);
+                    color: var(--texte_blanc);
+                    border-radius: var(--arrondi_bloc);
+                    padding: 1.2rem 1.5rem;
+                    margin-bottom: 1.5rem;
+
+                    &.visible {
+                        display: block;
+                    }
+
+                    h3 {
+                        margin: 0 0 0.4rem;
+                        color: var(--texte_dore);
+                    }
+
+                    .actions_admin_rapides {
+                        display: flex;
+                        gap: 0.8rem;
+                        flex-wrap: wrap;
+                        margin-top: 0.8rem;
+
+                        .bouton_admin {
+                            background: var(--texte_dore);
+                            color: #1c1c1c;
+                            border: none;
+                            border-radius: 0.4rem;
+                            padding: 0.6rem 1rem;
+                            font-weight: 700;
+                            cursor: pointer;
+                        }
+                    }
+                }
+
+                .formulaire_compte {
+                    display: none;
+                    flex-direction: column;
+                    gap: 0.8rem;
+
+                    &.panneau_actif {
+                        display: flex;
+                    }
+
+                    h3 {
+                        margin-top: 0;
+                        font-size: 1.5rem;
+                    }
+
+                    label {
+                        font-weight: 600;
+                    }
+
+                    input {
+                        padding: 0.75rem 1rem;
+                        border: 2px solid var(--couleur_bordure);
+                        border-radius: 0.5rem;
+                        font-size: 1.05rem;
+                        background: var(--couleur_page);
+                        color: var(--texte_noir);
+                    }
+
+                    .resume_progression_compte {
+                        background: var(--couleur_page);
+                        padding: 1rem;
+                        border-radius: 0.5rem;
+                        margin: 0.6rem 0;
+                    }
+
+                    .bouton_enregistrer {
+                        margin-top: 0.6rem;
+                        background: var(--couleur_boutique);
+                        color: var(--texte_blanc);
+                        border: none;
+                        border-radius: 0.5rem;
+                        padding: 0.85rem 1.4rem;
+                        font-size: 1.05rem;
+                        font-weight: 700;
+                        cursor: pointer;
+                        align-self: flex-start;
+                    }
+
+                    .message_confirmation {
+                        color: var(--couleur_boutique);
+                        font-weight: 700;
+                    }
+                }
+
+                .zone_danger {
+                    background: rgba(185, 56, 56, 0.08);
+                    padding: 1.5rem;
+                    border-radius: 0.5rem;
+                    border: 2px solid #b93838;
+
+                    .bouton_supprimer {
+                        background: #b93838;
+                        color: var(--texte_blanc);
+                        border: none;
+                        border-radius: 0.5rem;
+                        padding: 0.9rem 1.5rem;
+                        font-weight: 700;
+                        cursor: pointer;
+                        align-self: flex-start;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        .compte_box {
+            .auth_grille,
+            .compte_grille {
+                flex-direction: column;
+            }
+        }
+    }
+}
+
+.liste_comptes_json {
+    list-style: none;
+    padding: 0;
+    margin: 0.8rem 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+.liste_comptes_json li {
+    background: var(--couleur_page);
+    color: var(--texte_noir);
+    border-left: 4px solid var(--couleur_boutique);
+    padding: 0.6rem 0.9rem;
+    border-radius: 0.4rem;
+    font-size: 0.92rem;
+}

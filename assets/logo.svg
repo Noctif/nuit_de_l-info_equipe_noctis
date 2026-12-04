@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 410" width="600" height="410">
+  <style>
+    .krono-fill { fill: currentColor; }
+    .krono-stroke { stroke: currentColor; fill: none; }
+  </style>
+  <!-- Outer thick arch -->
+  <path class="krono-stroke" d="M 72 242 A 228 222 0 0 1 528 242" stroke-width="15" stroke-linecap="butt"/>
+  <!-- Inner arch and base line -->
+  <path class="krono-stroke" d="M 98 238 A 202 196 0 0 1 502 238 L 98 238 Z" stroke-width="5"/>
+  <!-- Sunburst rays inside dial -->
+  <!-- Left ray -->
+  <polygon class="krono-fill" points="256,238 118,152 146,115 270,238"/>
+  <!-- Center wide wedge -->
+  <polygon class="krono-fill" points="284,238 200,66 400,66 316,238"/>
+  <!-- Right ray -->
+  <polygon class="krono-fill" points="330,238 454,115 482,152 344,238"/>
+  <!-- KRONO bold geometric typography -->
+  <g class="krono-fill">
+    <!-- K -->
+    <rect x="65" y="275" width="15" height="90"/>
+    <polygon points="80,318 126,275 145,275 94,321 146,365 126,365 80,325"/>
+    <!-- R -->
+    <rect x="160" y="318" width="15" height="47"/>
+    <path d="M 160 275 L 212 275 A 26 26 0 0 1 212 327 L 175 327 L 175 313 L 210 313 A 12 12 0 0 0 210 289 L 160 289 Z"/>
+    <polygon points="204,324 221,324 246,365 228,365"/>
+    <!-- O -->
+    <path fill-rule="evenodd" d="M 304 273 A 47 47 0 1 1 304 367 A 47 47 0 1 1 304 273 Z M 304 287 A 33 33 0 1 0 304 353 A 33 33 0 1 0 304 287 Z"/>
+    <!-- N -->
+    <polygon points="368,365 368,275 383,275 426,342 426,275 441,275 441,365 426,365 383,298 383,365"/>
+    <!-- O -->
+    <path fill-rule="evenodd" d="M 505 273 A 47 47 0 1 1 505 367 A 47 47 0 1 1 505 273 Z M 505 287 A 33 33 0 1 0 505 353 A 33 33 0 1 0 505 287 Z"/>
+  </g>
+</svg>
